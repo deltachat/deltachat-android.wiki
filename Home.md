@@ -1,3 +1,3 @@
-This Wiki can be used by everyone for any Delta Chat related purpose. Just add a page below and fill it.
+Currently, there is no real use of this wiki, but it can be used by everyone for any Delta Chat related purpose. Just add a page below and fill it.
 
 [[This is a test page]]
