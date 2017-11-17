@@ -1,3 +1,0 @@
-- [[DialogActivity]] - show the chats overview
-- [[ChatActivity]] - show a chat, a group chat, an encrypted chat or a channel
-- ...
