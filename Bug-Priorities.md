@@ -74,16 +74,21 @@ OK, here are the priorization categories, already augmented with todo-items that
 
 
 
-#### 2. Only affects a limited user group
+#### 2. Only affects Specific Configuration
+
+##### 2.1.1 Entire Application not usable
+   ...
+
+#### 3. Only affects Specific Providers
 
 ##### 2.1 Unusables
 
-##### 2.1.1 Entire Application not usable (Specific Providers)
+##### 2.1.1 Entire Application not usable
 
    * google: Is it advisable to use/support or inform users about the privacy implications?
      * Problem with two-factor sign-in verification https://github.com/deltachat/deltachat-android/issues/20
      * New message do not appear if app is open https://github.com/deltachat/deltachat-android/issues/27
 
-##### 2.1.1 Entire Application not usable (Specific Configuration)
+
 
 ##### ...
