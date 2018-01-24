@@ -36,7 +36,7 @@ OK, here are the priorization categories, already augmented with todo-items that
 
 ###### 1.2.1 Entire Application usage
 
-   * The contact list gets spammed, and inconsistent message categorization errors are reported that are not traceable (=> replace MR_ORIGIN_ decimals of contacts with a set of status property fields that are references to the triggering message?)
+   * The contact list gets spammed, and inconsistent message categorization errors are reported that are neither traceable nor revertible (=> replace MR_ORIGIN_ decimals of contacts with a set of status property fields that are references to the triggering message?)
      * Make messages appear in chat if contact is known https://github.com/deltachat/deltachat-android/issues225
      * No alert for new message in Contact Requests (also mentions inconsistencies) https://github.com/deltachat/deltachat-android/issues/228
      * IMAP folder ignore list: additional entries & custom string https://github.com/deltachat/deltachat-android/issues/239
