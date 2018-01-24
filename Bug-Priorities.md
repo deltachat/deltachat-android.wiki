@@ -23,10 +23,10 @@ OK, here are the priorization categories, already augmented with todo-items that
         * No alert for new message in Contact Requests (by default, show email log below the chat list scroll box, if there are unread messages) https://github.com/deltachat/deltachat-android/issues/228
         * ...
 
-   * When mailbox is full (server limit), no more chat or email messages can be received. (=> server space limits needed)
+   * When mailbox is full (server limit), no more chat or email messages can be received. (=> server space limits needed, can it be determined automatically?, do user notification / dropping of old messages)
      * Request: POP protocol implementation https://github.com/deltachat/deltachat-android/issues/227
 
-   * When local filesystem is full (client limit), no more chat or email messages can be received. (=> local free space needs to be considered for user notification / dropping old messages)
+   * When local filesystem is full (client limit), no more chat or email messages can be received. (=> local free space needs to be determined, do user notification / dropping of old messages)
      * 
 
 ###### 1.1.2 Specific Feature not usable
