@@ -42,7 +42,7 @@ OK, here are the priorization categories, already augmented with todo-items that
      * IMAP folder ignore list: additional entries & custom string https://github.com/deltachat/deltachat-android/issues/239
 
    * When undetected spam arrives (may always happen),
-   there is no way to dismiss the message and its adresses as spam.
+   there is no way to dismiss the message as spam (and revert the address status changes that this message had triggered).
      * graceful handling of false negative spam https://github.com/deltachat/deltachat-android/issues/240
 
 ###### 1.2.1 Specific Feature usage
