@@ -46,6 +46,7 @@ OK, here are the priorization categories, already augmented with todo-items that
    * Long chat histories are not manageable. (=> periodical and archive up-to-this message functions)
      * Option to limit history download https://github.com/deltachat/deltachat-android/issues/21
      * Contact requests are never emptied https://github.com/deltachat/deltachat-android/issues/132
+     * Introduce a limit for number of messages in a chat https://github.com/deltachat/deltachat-android/issues/244
 
    * Chats on the server or continued on other clients are not downloaded. (=> watch chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy and init with lastuid=1 https://github.com/deltachat/deltachat-android/issues/210#issuecomment-358124815)
      * message to own address https://github.com/deltachat/deltachat-android/issues/148 (a work item probably wrongly closed for an overview issue)
