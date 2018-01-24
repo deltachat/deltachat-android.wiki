@@ -20,7 +20,7 @@ OK, here are the priorization categories, already augmented with todo-items that
 
    * There are common use cases for which the current defaults do not work. For example, first-time messages from not yet known contacts can not be seen and answered (=> 4 additional config options are required)
      * See https://github.com/deltachat/deltachat-core/wiki/Use-Cases
-        * No alert for new message in Contact Requests https://github.com/deltachat/deltachat-android/issues/228
+        * No alert for new message in Contact Requests (by default, show email log below the chat list scroll box, if there are unread messages) https://github.com/deltachat/deltachat-android/issues/228
         * ...
 
    * When mailbox is full (server limit), no more chat or email messages can be received. (=> server space limits needed)
@@ -36,7 +36,9 @@ OK, here are the priorization categories, already augmented with todo-items that
 
 ###### 1.2.1 Entire Application usage
 
-   * The contact list gets spammed, and untraceable message categorization errors (=> replace mr_origin decimals with status properties that contain references to the triggering message?)
+   * The contact list gets spammed, and inconsistent message categorization errors are reported that are not traceable (=> replace MR_ORIGIN_ decimals of contacts with a set of status property fields that are references to the triggering message?)
+     * Make messages appear in chat if contact is known https://github.com/deltachat/deltachat-android/issues225
+     * No alert for new message in Contact Requests (also mentions inconsistencies) https://github.com/deltachat/deltachat-android/issues/228
      * IMAP folder ignore list: additional entries & custom string https://github.com/deltachat/deltachat-android/issues/239
 
    * When undetected spam arrives (may always happen),
