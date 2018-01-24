@@ -1,66 +1,73 @@
 
 ### User-Centered, Prioritized Bug Listings
 
-This is an idea to organize development priorities, so that most grave issues with the current code can be fixed first, edges found in existing features are polished quickly, and many duplicate issue reports and discussions can be avoided. It should help give testers and users the overall positive experience, that is so important for positive reception.
+This is an idea to guide development priorities, so that the most grave issues with the current code can be fixed first, edges found in existing features are polished quickly, and many duplicate issue reports and discussions can be avoided. This should help to give testers and users the overall positive experience, that is so important for a positive reception, and to avoid driving testers and early adopters away.
 
 Instead of the manual example listings here, they could better be based on issue tagging and filtering in the future.
 
-OK, here are the priorization categories with corresponding example bugs:
+OK, here are the priorization categories with example issues and summarizing todo-items where applicable:
 
-#### Unusables
+#### 1. Affects everybody
 
-* ##### Entire Application not usable
-   When chat folder can not be created in root folder,
+##### 1.1 Unusables
+
+###### 1.1.1 Entire Application not usable (tripple 1. issues)
+   * When chat folder can not be created in root folder,
    regular email traffic is disturbed by chat messages and receipts. (=> fallback to INBOX Subfolder)
-   * https://github.com/deltachat/deltachat-android/issues/28
-   * delete from server https://github.com/deltachat/deltachat-android/issues/80
-   * Domain Factory mailbox integration https://github.com/deltachat/deltachat-android/issues/103
-   * Chats folder not created or used https://github.com/deltachat/deltachat-android/issues/108
+     * Strato Mailbox Integration https://github.com/deltachat/deltachat-android/issues/28
+     * delete from server https://github.com/deltachat/deltachat-android/issues/80
+     * Domain Factory mailbox integration https://github.com/deltachat/deltachat-android/issues/103
+     * Chats folder not created or used https://github.com/deltachat/deltachat-android/issues/108
 
-   There are common use cases for which the current defaults do not work. For example, first-time messages from not yet known contacts can not be seen and answered (=> 4 additional config options are required)
-   * See https://github.com/deltachat/deltachat-core/wiki/Use-Cases
-        * https://github.com/deltachat/deltachat-android/issues/228
+   * There are common use cases for which the current defaults do not work. For example, first-time messages from not yet known contacts can not be seen and answered (=> 4 additional config options are required)
+     * See https://github.com/deltachat/deltachat-core/wiki/Use-Cases
+        * No alert for new message in Contact Requests https://github.com/deltachat/deltachat-android/issues/228
+        * ...
 
-   When mailbox is full (server limit),
-   no more chat or email messages can be received. (=> server space limits needed)
-   Request: POP protocol implementation
-   * https://github.com/deltachat/deltachat-android/issues/227
+   * When mailbox is full (server limit), no more chat or email messages can be received. (=> server space limits needed)
+     * Request: POP protocol implementation https://github.com/deltachat/deltachat-android/issues/227
 
-   When local filesystem is full (client limit),
-   no more chat or email messages can be received. (=> local total disk usage limits needed)
-   Request: POP protocol implementation
-   * https://github.com/deltachat/deltachat-android/issues/28
+   * When local filesystem is full (client limit), no more chat or email messages can be received. (=> local total disk usage limits needed)
+     * 
 
-* ##### Specific Feature not usable
-
-* ##### Specific Providers that are not usable
-
-   google: Is it advisable to use/support or inform users about the privacy implications?
-   * https://github.com/deltachat/deltachat-android/issues/20
-   * https://github.com/deltachat/deltachat-android/issues/27
+###### 1.1.2 Specific Feature not usable
 
 
-#### Deterring Disturbances
+##### 1.2 Deterring Disturbances
 
    The contact list gets spammed, and untraceable message categorization errors (=> replace mr_origin decimals with status properties that contain references to the triggering message?)
-   * IMAP folder ignore list: additional entries & custom string #239
-
-   * https://github.com/deltachat/deltachat-android/issues/47
+   * IMAP folder ignore list: additional entries & custom string https://github.com/deltachat/deltachat-android/issues/239
 
    When undetected spam arrives (may always happen),
    there is no way to dismiss the message and its adresses as spam.
-   * graceful handling of false negative spam #240
+   * graceful handling of false negative spam https://github.com/deltachat/deltachat-android/issues/240
 
 
-#### Missing Usability
-   Long chat histories are not easily manageable. (=> periodical and archive up-to-this message functions)
-   * https://github.com/deltachat/deltachat-android/issues/21
-   * Contact requests are never emptied #132
+##### 1.3 Expected Functionality (for MUAs in particular)
+   Long chat histories are not manageable. (=> periodical and archive up-to-this message functions)
+   * Option to limit history download https://github.com/deltachat/deltachat-android/issues/21
+   * Contact requests are never emptied https://github.com/deltachat/deltachat-android/issues/132
 
    Chats on the server or continued on other clients are not downloaded. (=> watch chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy and init with lastuid=1 https://github.com/deltachat/deltachat-android/issues/210#issuecomment-358124815)
    * message to own address https://github.com/deltachat/deltachat-android/issues/148 (a work item probably wrongly closed for an overview issue)
-   * Multiple devices on same email address #159
+   * Multiple devices on same email address https://github.com/deltachat/deltachat-android/issues/159
    * Improve multi-device support https://github.com/deltachat/deltachat-core/issues/52
 
-#### Nuisances
+##### 1.4 Nuisances
    * Messages not removed from mailbox https://github.com/deltachat/deltachat-android/issues/95
+
+
+
+
+
+#### 2. Only affects a limited user group
+
+##### 2.1 Unusables
+
+##### 2.1.1 Entire Application not usable (Specific Providers)
+
+   * google: Is it advisable to use/support or inform users about the privacy implications?
+     * Problem with two-factor sign-in verification https://github.com/deltachat/deltachat-android/issues/20
+     * New message do not appear if app is open https://github.com/deltachat/deltachat-android/issues/27
+
+##### 2.1.1 Entire Application not usable (Specific Configuration)
