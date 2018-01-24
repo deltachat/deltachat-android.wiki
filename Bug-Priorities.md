@@ -5,7 +5,7 @@ This is an idea to guide development priorities, so that the most grave issues w
 
 Instead of the manual example listings here, they could better be based on issue tagging and filtering in the future.
 
-OK, here are the priorization categories with example issues and summarizing todo-items where applicable:
+OK, here are the priorization categories already augmented with todo-items that were derived from their related issues:
 
 #### 1. Affects everybody
 
