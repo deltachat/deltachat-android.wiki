@@ -34,6 +34,8 @@ OK, here are the priorization categories, already augmented with todo-items that
 
 ##### 1.2 Deterring Disturbances
 
+###### 1.2.1 Entire Application usage
+
    * The contact list gets spammed, and untraceable message categorization errors (=> replace mr_origin decimals with status properties that contain references to the triggering message?)
      * IMAP folder ignore list: additional entries & custom string https://github.com/deltachat/deltachat-android/issues/239
 
@@ -41,22 +43,32 @@ OK, here are the priorization categories, already augmented with todo-items that
    there is no way to dismiss the message and its adresses as spam.
      * graceful handling of false negative spam https://github.com/deltachat/deltachat-android/issues/240
 
+###### 1.2.1 Specific Feature usage
 
 ##### 1.3 Expected Functionality (for MUAs in particular)
+
+###### 1.3.1 Entire Application usage
+
    * Long chat histories are not manageable. (=> periodical and archive up-to-this message functions)
      * Option to limit history download https://github.com/deltachat/deltachat-android/issues/21
      * Contact requests are never emptied https://github.com/deltachat/deltachat-android/issues/132
      * Introduce a limit for number of messages in a chat https://github.com/deltachat/deltachat-android/issues/244
 
-   * Chats on the server or continued on other clients are not downloaded. (=> watch chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy and init with lastuid=1 https://github.com/deltachat/deltachat-android/issues/210#issuecomment-358124815)
+
+###### 1.3.2 Specific Feature usage
+
+   * (Interoprability) Chats on the server or continued on other clients are not downloaded. (=> watch chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy and init with lastuid=1 https://github.com/deltachat/deltachat-android/issues/210#issuecomment-358124815)
      * message to own address https://github.com/deltachat/deltachat-android/issues/148 (a work item probably wrongly closed for an overview issue)
      * Multiple devices on same email address https://github.com/deltachat/deltachat-android/issues/159
      * Improve multi-device support https://github.com/deltachat/deltachat-core/issues/52
 
 ##### 1.4 Nuisances
+###### 1.4.1 Entire Application usage
+
    * Messages not removed from mailbox https://github.com/deltachat/deltachat-android/issues/95
 
 
+###### 1.4.2 Specific Feature usage
 
 
 
@@ -71,3 +83,5 @@ OK, here are the priorization categories, already augmented with todo-items that
      * New message do not appear if app is open https://github.com/deltachat/deltachat-android/issues/27
 
 ##### 2.1.1 Entire Application not usable (Specific Configuration)
+
+##### ...
