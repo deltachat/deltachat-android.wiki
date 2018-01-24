@@ -51,7 +51,7 @@ OK, here are the priorization categories, already augmented with todo-items that
 
 ###### 1.3.1 Entire Application usage
 
-   * Long chat histories are not manageable. (=> periodical and archive up-to-this message functions)
+   * Long chat histories are not manageable. (=> default periodical archiving, up to second last month?, if chat exceeds 100 messages, and manual archive up-to-this message?)
      * Option to limit history download https://github.com/deltachat/deltachat-android/issues/21
      * Contact requests are never emptied https://github.com/deltachat/deltachat-android/issues/132
      * Introduce a limit for number of messages in a chat https://github.com/deltachat/deltachat-android/issues/244
