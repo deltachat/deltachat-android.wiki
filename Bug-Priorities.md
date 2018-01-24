@@ -26,7 +26,7 @@ OK, here are the priorization categories, already augmented with todo-items that
    * When mailbox is full (server limit), no more chat or email messages can be received. (=> server space limits needed)
      * Request: POP protocol implementation https://github.com/deltachat/deltachat-android/issues/227
 
-   * When local filesystem is full (client limit), no more chat or email messages can be received. (=> local total disk usage limits needed)
+   * When local filesystem is full (client limit), no more chat or email messages can be received. (=> local free space needs to be considered for user notification / dropping old messages)
      * 
 
 ###### 1.1.2 Specific Feature not usable
