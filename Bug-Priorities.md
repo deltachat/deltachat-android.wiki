@@ -7,7 +7,7 @@ Instead of the manual example listings here, they could better be based on issue
 
 OK, here are the priorization categories, already augmented with todo-items that were derived from their related issues:
 
-#### 1. Affects everybody
+#### 1. Affects users in general
 
 ##### 1.1 Unusables
 
