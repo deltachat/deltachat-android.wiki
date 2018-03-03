@@ -21,7 +21,7 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
      * Domain Factory mailbox integration https://github.com/deltachat/deltachat-android/issues/103
      * Chats folder not created or used https://github.com/deltachat/deltachat-android/issues/108
 
-   * There are common use cases for which the current defaults do not work. For example, first-time messages from not yet known contacts can not be seen and answered (=> 4 additional config options are required)
+   * There are common use cases for which the current defaults do not work. For example, first-time messages from not yet known contacts can not be seen and answered (=> 4 additional config options are required) https://github.com/deltachat/deltachat-android/issues/229
      * See https://github.com/deltachat/deltachat-core/wiki/Use-Cases
         * No alert for new message in Contact Requests (by default, show email log below the chat list scroll box, if there are unread messages) https://github.com/deltachat/deltachat-android/issues/228
         * ...
