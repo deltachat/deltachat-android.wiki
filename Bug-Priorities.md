@@ -13,8 +13,10 @@ OK, here are the priorization categories, already augmented with todo-items that
 
 ###### 1.1.1 Entire Application not usable (tripple 1. issues)
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users:%3A+in+general%22+label%3A%22severity+4:%3A+not+usable%22+label%3A%22impairs:%3A+overall+app+usage%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+overall+app+usage%22
 
+
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22  +label%3A%22impairs%3A+overall+app+usage%22
 
    * Regular email traffic is disturbed by chat messages and receipts, if chat client is not online or chat folder can not be created. (=> use a server-based SIEVE filter, watch the chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy, and have a fallback to create the chat folder under INBOX, if necessary)
      * Strato Mailbox Integration https://github.com/deltachat/deltachat-android/issues/28
@@ -35,10 +37,14 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 
 ###### 1.1.2 Specific Feature not usable
 
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+specific+feature%22
 
 ##### 1.2 Deterring Disturbances
 
 ###### 1.2.1 Entire Application usage
+
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22
++label%3A%22severity+3%3A+deterring+disturbance%22+label%3A%22impairs%3A+overall+app+usage%22
 
    * The contact list gets spammed, and inconsistent message categorization errors are reported that are neither traceable nor revertible (=> replace MR_ORIGIN_ decimals of contacts with a set of status property fields that are references to the triggering message?)
      * Make messages appear in chat if contact is known https://github.com/deltachat/deltachat-android/issues225
@@ -51,9 +57,15 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 
 ###### 1.2.1 Specific Feature usage
 
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22
++label%3A%22severity+3%3A+deterring+disturbance%22+label%3A%22impairs%3A+specific+feature%22
+
+
 ##### 1.3 Expected Functionality (for MUAs in particular)
 
 ###### 1.3.1 Entire Application usage
+
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+2%3A+expected+function%22+label%3A%22impairs%3A+overall+app+usage%22
 
    * Long chat histories are not manageable. (=> default periodical archiving, up to second last month?, if chat exceeds 100 messages, and manual archive up-to-this message?)
      * Option to limit history download https://github.com/deltachat/deltachat-android/issues/21
@@ -63,6 +75,8 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 
 ###### 1.3.2 Specific Feature usage
 
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+2%3A+expected+function%22+label%3A%22impairs%3A+specific+feature%22
+
    * (Interoprability) Chats on the server or continued on other clients are not downloaded. (=> watch chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy and init with lastuid=1 https://github.com/deltachat/deltachat-android/issues/210#issuecomment-358124815)
      * message to own address https://github.com/deltachat/deltachat-android/issues/148 (a work item probably wrongly closed for an overview issue)
      * Multiple devices on same email address https://github.com/deltachat/deltachat-android/issues/159
@@ -71,23 +85,43 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 ##### 1.4 Nuisances
 ###### 1.4.1 Entire Application usage
 
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+1%3A+nuisance%22+label%3A%22impairs%3A+overall+app+usage%22
+
    * Messages not removed from mailbox https://github.com/deltachat/deltachat-android/issues/95
 
 
 ###### 1.4.2 Specific Feature usage
 
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+1%3A+nuisance%22+label%3A%22impairs%3A+specific+feature%22
+
+
+##### 1.4 Feature Requests
+###### 1.4.1 Entire Application
+
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+overall+app+usage%22
+
+
+###### 1.4.2 Specific Feature
+
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+specific+feature%22
+
 
 
 #### 2. Only affects Specific Configuration
 
-##### 2.1.1 Entire Application not usable
-   ...
-
-#### 3. Only affects Specific Providers
-
 ##### 2.1 Unusables
 
 ##### 2.1.1 Entire Application not usable
+
+
+
+
+
+#### 3. Only affects Specific Providers
+
+##### 3.1 Unusables
+
+##### 3.1.1 Entire Application not usable
 
    * google: Is it advisable to use/support or inform users about the privacy implications?
      * Problem with two-factor sign-in verification https://github.com/deltachat/deltachat-android/issues/20
@@ -95,4 +129,3 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 
 
 
-##### ...
