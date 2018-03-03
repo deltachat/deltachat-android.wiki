@@ -3,9 +3,9 @@
 
 The groups shall help dedicating development resources, so that the most grave issues with the current code can be fixed first, and prominent issues found in existing features are polished quickly. This should avoid many duplicate issue reports and discussions. And should also give testers and early users a less bumpy overall experience, that is so important for a positive reception, and avoids driving testers and early adopters away.
 
-The priority groups may be used by the developers to add issues to their ToDo lists.
+The priority groups may be used by the developers to add issues to the ToDo list.
 
-The groups are based on labels describing the affected user base, the severity of the issue, and the issues impact on the application usage.
+The groups are based on labels describing the affected user base, the severity of the issue, and the issues impact on the application usage. And the ranking is compiled by combining different label combinations.
 
 #### 1. `affects users: in general`
 
