@@ -1,5 +1,5 @@
 
-### Bug priority groups based on user-impact
+### User-impact bug priority groups
 
 This is an idea to help dedicating development resources, so that the most grave issues with the current code can be fixed first, edges found in existing features are polished quickly. This avoids many duplicate issue reports and discussions. And should also help to give testers and users a less bumpy overall experience, that is so important for a positive reception, and avoids driving testers and early adopters away.
 
