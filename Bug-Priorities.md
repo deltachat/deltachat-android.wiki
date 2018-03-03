@@ -12,6 +12,10 @@ OK, here are the priorization categories, already augmented with todo-items that
 ##### 1.1 Unusables
 
 ###### 1.1.1 Entire Application not usable (tripple 1. issues)
+
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users:%3A+in+general%22+label%3A%22severity+4:%3A+not+usable%22+label%3A%22impairs:%3A+overall+app+usage%22
+
+
    * Regular email traffic is disturbed by chat messages and receipts, if chat client is not online or chat folder can not be created. (=> use a server-based SIEVE filter, watch the chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy, and have a fallback to create the chat folder under INBOX, if necessary)
      * Strato Mailbox Integration https://github.com/deltachat/deltachat-android/issues/28
      * delete from server https://github.com/deltachat/deltachat-android/issues/80
