@@ -5,7 +5,7 @@ This is an idea to help dedicating development resources, so that the most grave
 
 The priority groups may be used by the developers to add issues to their ToDo lists.
 
-The groups are base on the affected user base, the severity of the issue, and its impact on the application usage.
+The groups are based on labels describing the affected user base, the severity of the issue, and the issues impact on the application usage.
 
 #### 1. `affects users: in general`
 
