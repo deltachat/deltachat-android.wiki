@@ -172,7 +172,7 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 
 ###### 3.1.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
    * google: Is it advisable to use/support or inform users about the privacy implications?
@@ -182,50 +182,50 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 
 ###### 3.1.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 ##### 3.2 `severity 3: deterring disturbance`
 
 ###### 3.2.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+3%3A+deterring+disturbance%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+3%3A+deterring+disturbance%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ###### 3.2.1 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+3%3A+deterring+disturbance%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+3%3A+deterring+disturbance%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ##### 3.3 `severity 2: expected function` (for MUAs in particular)
 ###### 3.3.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+2%3A+expected+function%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+2%3A+expected+function%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 ###### 3.3.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+2%3A+expected+function%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+2%3A+expected+function%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ##### 3.4 `severity 1: nuisance`
 ###### 3.4.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+1%3A+nuisance%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+1%3A+nuisance%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 ###### 3.4.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+1%3A+nuisance%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+1%3A+nuisance%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 
 ##### 3.5 `severity 0: feature request`
 ###### 3.5.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ###### 3.5.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 
