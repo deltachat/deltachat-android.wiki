@@ -15,7 +15,7 @@ The groups are based on labels describing the affected user base, the severity o
 
 https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+4%3A+not+usable%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
-   * Regular email traffic is disturbed by chat messages and receipts, if chat client is not online or chat folder can not be created. (=> use a server-based SIEVE filter, watch the chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy, and have a fallback to create the chat folder under INBOX, if necessary)
+   * Regular email traffic is disturbed by chat messages and receipts, if chat client is not online or chat folder can not be created. (=> use a server-based SIEVE filter, watch the chat folder https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy, and have a fallback to create the chat folder under INBOX, if necessary) https://github.com/deltachat/deltachat-core/issues/117
      * Strato Mailbox Integration https://github.com/deltachat/deltachat-android/issues/28
      * delete from server https://github.com/deltachat/deltachat-android/issues/80
      * Domain Factory mailbox integration https://github.com/deltachat/deltachat-android/issues/103
