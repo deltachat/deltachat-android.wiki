@@ -7,6 +7,8 @@ The priority groups may be used by the developers to add issues to the ToDo list
 
 The groups are based on labels describing the affected user base, the severity of the issue, and the issues impact on the application usage. And the ranking is compiled by combining different label combinations.
 
+For a discussion about this topic, see https://github.com/deltachat/deltachat-android/issues/245
+
 #### 1. `affects users: in general`
 
 ##### 1.1 `severity 4: not usable`
