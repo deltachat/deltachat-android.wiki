@@ -95,12 +95,12 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 ##### 1.5 `severity 0: feature request`
 ###### 1.5.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ###### 1.5.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+in+general%22+label%3A%22feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 
@@ -155,12 +155,12 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 ##### 2.5 `severity 0: feature request`
 ###### 2.5.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+config%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+config%22+label%3A%22feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ###### 2.5.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+config%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+config%22+label%3A%22feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 
@@ -222,12 +222,12 @@ https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affe
 ##### 3.5 `severity 0: feature request`
 ###### 3.5.1 `impairs: overall app usage`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22feature+request%22+label%3A%22impairs%3A+overall+app+usage%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 ###### 3.5.2 `impairs: specific feature`
 
-https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22severity+0%3A+feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
+https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Adeltachat+label%3A%22affects+users%3A+specific+provider/hard-/software%22+label%3A%22feature+request%22+label%3A%22impairs%3A+specific+feature%22+-label%3Aduplicate+-label%3A%22part+of+overlapping+issue%22
 
 
 
