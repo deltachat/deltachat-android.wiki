@@ -1,4 +1,4 @@
-
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
 ### User-impact bug priority groups
 
 The groups shall help dedicating development resources, so that the most grave issues with the current code can be fixed first, and prominent issues found in existing features are polished quickly. This should avoid many duplicate issue reports and discussions. And should also give testers and early users a less bumpy overall experience, that is so important for a positive reception, and avoids driving testers and early adopters away.
