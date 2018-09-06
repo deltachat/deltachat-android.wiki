@@ -1,3 +1,5 @@
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
+
 With Delta growing and frequent releases flowing in let's sort what could be done, in the fullness of time, to increase reliability. Some initial thoughts ...
 
 - automated testing of the core
