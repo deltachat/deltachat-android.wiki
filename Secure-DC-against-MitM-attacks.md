@@ -1,3 +1,5 @@
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
+
 * Include the PGP fingerprint in a QR code that also contains the email address
 
 * Use Key Gossip (https://github.com/deltachat/deltachat-android/issues/163#issuecomment-336632069 and https://github.com/deltachat/deltachat-core/issues/63) compare keys:
