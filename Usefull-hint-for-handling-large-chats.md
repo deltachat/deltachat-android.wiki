@@ -1,3 +1,5 @@
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
+
 # How to jump to first message of a chat
 
 To go to the first message you can:
